@@ -156,7 +156,8 @@ end)
 
 if name == "VISUALS" then
     makeToggle(page, "ESP", 60)
-    makeToggle(page, "PLAYER NAMES", 110)makeToggle(page, "DISTANCE", 160)
+    makeToggle(page, "PLAYER NAMES", 110)
+    makeToggle(page, "DISTANCE", 160)
     makeToggle(page, "RAINBOW COLOR", 210)
 else
     local info = Instance.new("TextLabel")
